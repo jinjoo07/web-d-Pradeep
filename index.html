@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LucidDream | AI Image Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="studio-card">
+        <header>
+            <h1 class="logo-text">Lucid<span>Dream</span></h1>
+            <p class="subtitle">Manifest your imagination into reality</p>
+        </header>
+
+        <section class="input-area">
+            <textarea id="promptInput" placeholder="A futuristic samurai in a cyberpunk forest, 8k, cinematic lighting..."></textarea>
+            
+            <div class="config-row">
+                <div class="select-wrapper">
+                    <select id="modelSelect">
+                        <option value="openai">OpenAI DALL·E 3</option>
+                        <option value="stability">Stability SDXL</option>
+                    </select>
+                </div>
+                <button id="generateBtn" class="primary-btn">
+                    <span class="btn-text">Visualize</span>
+                    <div class="btn-loader hidden"></div>
+                </button>
+            </div>
+        </section>
+
+        <section id="canvas" class="display-area">
+            <div id="placeholder">
+                <div class="icon-plus">+</div>
+                <p>Waiting for your prompt...</p>
+            </div>
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
